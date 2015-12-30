@@ -1,2 +1,2 @@
-this更新
-to the platform_cloud wiki!
+#笔记
+[[大数据|bigdata/bigdata.md]]
