@@ -1,2 +1,2 @@
 #笔记
-[bigdata](bigdata/bigdata.md)
+[bigdata](bigdata)
